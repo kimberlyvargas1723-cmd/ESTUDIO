@@ -1,3 +1,34 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "userAvatar",
+      "description": "User avatar placeholder",
+      "imageUrl": "https://images.unsplash.com/photo-1540569014015-19a7be504e3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg5MDE5MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "dashboardWelcome",
+      "description": "Welcome banner for dashboard",
+      "imageUrl": "https://images.unsplash.com/photo-1544822688-c5f41d2c1972?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxsaWJyYXJ5JTIwc3R1ZHl8ZW58MHx8fHwxNzU4OTAxMTg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "library study"
+    },
+    {
+      "id": "studyPlan",
+      "description": "Image for study plan page",
+      "imageUrl": "https://images.unsplash.com/photo-1643446757604-c2b7c45c45dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjYWxlbmRhciUyMHNjaGVkdWxlfGVufDB8fHx8MTc1ODk4MzA5OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "calendar schedule"
+    },
+    {
+      "id": "examTime",
+      "description": "Image for exams page",
+      "imageUrl": "https://images.unsplash.com/photo-1597011770032-32243bed61f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx0ZXN0JTIwcGFwZXJ8ZW58MHx8fHwxNzU4OTM2NDQ1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "test paper"
+    },
+    {
+      "id": "congratulations",
+      "description": "Image for completing a task or exam",
+      "imageUrl": "https://images.unsplash.com/photo-1635338323046-b9fa5d27ccc5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmaXJld29ya3MlMjBjZWxlYnJhdGlvbnxlbnwwfHx8fDE3NTg5NzMzOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fireworks celebration"
+    }
+  ]
 }
