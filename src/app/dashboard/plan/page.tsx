@@ -203,7 +203,7 @@ export default function PlanPage() {
               <CardTitle>Plan Semanal Detallado</CardTitle>
               <CardDescription>
                 Tu guía día a día para alcanzar el éxito.
-              </Description>
+              </CardDescription>
             </CardHeader>
             <CardContent>
               <div
