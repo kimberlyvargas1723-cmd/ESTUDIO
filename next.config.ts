@@ -30,6 +30,17 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  webpack: (config, { isServer }) => {
+    // Fix for 'async_hooks' not found error in client-side builds
+    if (!isServer) {
+        config.resolve.fallback = {
+            ...config.resolve.fallback,
+            async_hooks: false,
+        };
+    }
+
+    return config;
+  },
 };
 
 export default nextConfig;
